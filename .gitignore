@@ -26,3 +26,5 @@ __pycache__/
 
 # Non-source analysis artifacts
 *.ipynb
+config.bat
+node_modules
